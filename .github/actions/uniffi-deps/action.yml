@@ -4,5 +4,5 @@ runs:
   using: composite
   steps:
     - name: Install cargo-make
-      uses: taiki-e/install-action@b6ff580856c41316412a0b9b60540fbc6f8c82cc # v2.86.7
+      uses: taiki-e/install-action@ddbdb3c12fbe943b2930a6348dda5ca57d70454f # v2.90.18
       with: { tool: cargo-make@0.37 }
